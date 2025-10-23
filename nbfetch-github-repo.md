@@ -1,1 +1,1 @@
-https://github.com/hydroshare/nbfetch/issues
+https://github.com/hydroshare/nbfetch
